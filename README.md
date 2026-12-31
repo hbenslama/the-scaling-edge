@@ -27,6 +27,10 @@ Les fichiers `example_test.go` sont les exemples imprimés dans le livre : `go t
 
 *The `example_test.go` files are the examples printed in the book: `go test` checks that their output matches. The code is deliberately short. It shows the mechanism and does not replace a production library.*
 
+## Les corrigés · The solutions
+
+Les 245 exercices du livre sont corrigés dans [`corriges/`](corriges/README.md). *The book's 245 exercises are solved in [`solutions/`](solutions/README.md).*
+
 ## Les patterns · The patterns
 
 ### Chapitre 0 · Chapter 0
