@@ -2,7 +2,7 @@
 
 Le code Go du livre **The Scaling Edge, 130 patterns pour des architectures cloud scalables, sécurisées et sûres**, de Houssem Ben Slama. Un module par pattern, sans dépendance externe, avec ses tests.
 
-*English: this is the Go companion code for **The Scaling Edge: 130 Patterns for Scalable, Secure and Reliable Cloud Architectures**. One module per pattern, no external dependency, with tests. Folder names and comments are in French; the table below gives the English name of each pattern.*
+*English: this is the Go companion code for **The Scaling Edge: 130 Patterns for Scalable, Secure and Reliable Cloud Architectures**. One module per pattern, no external dependency, with tests. The English version, with comments and messages in English as printed in the English edition, is in the [`en/`](en) folder. Folder names are the same in both versions; the table below links each pattern in both languages.*
 
 - Le livre / the book : [houssembenslama.com/livres](https://www.houssembenslama.com/livres)
 - Ebook en français : [Gumroad](https://hbenslama.gumroad.com/l/the-scaling-edge) · English ebook: [Gumroad](https://hbenslama.gumroad.com/l/the-scaling-edge-en)
@@ -13,7 +13,7 @@ Go 1.24 ou plus récent / Go 1.24 or later.
 
 ```bash
 git clone https://github.com/hbenslama/the-scaling-edge.git
-cd the-scaling-edge/p063-disjoncteur
+cd the-scaling-edge/p063-disjoncteur      # English: cd the-scaling-edge/en/p063-disjoncteur
 go test -v ./...
 ```
 
@@ -33,202 +33,202 @@ Les fichiers `example_test.go` sont les exemples imprimés dans le livre : `go t
 
 | | Français | English |
 |---|---|---|
-| [P000](p000-lois) | Les lois de l'échelle | The Laws of Scale |
+| P000 | [Les lois de l'échelle](p000-lois) | [The Laws of Scale](en/p000-lois) |
 
 ### I. Fondations et découpage · Foundations and Decomposition
 
 | | Français | English |
 |---|---|---|
-| [P001](p001-scalabilite-horizontale) | Scalabilité horizontale | Horizontal Scaling |
-| [P002](p002-service-sans-etat) | Service sans état | Stateless Service |
-| [P003](p003-douze-facteurs) | Application douze facteurs | Twelve-Factor App |
-| [P004](p004-monolithe-modulaire) | Monolithe modulaire | Modular Monolith |
-| [P005](p005-contexte-delimite) | Contexte délimité | Bounded Context |
-| [P006](p006-capacite-metier) | Découpage par capacité métier | Decompose by Business Capability |
-| [P007](p007-figuier-etrangleur) | Figuier étrangleur | Strangler Fig |
-| [P008](p008-couche-anticorruption) | Couche anticorruption | Anti-Corruption Layer |
-| [P009](p009-architecture-cellulaire) | Architecture cellulaire | Cell-Based Architecture |
-| [P010](p010-tampons-deploiement) | Tampons de déploiement | Deployment Stamps |
+| P001 | [Scalabilité horizontale](p001-scalabilite-horizontale) | [Horizontal Scaling](en/p001-scalabilite-horizontale) |
+| P002 | [Service sans état](p002-service-sans-etat) | [Stateless Service](en/p002-service-sans-etat) |
+| P003 | [Application douze facteurs](p003-douze-facteurs) | [Twelve-Factor App](en/p003-douze-facteurs) |
+| P004 | [Monolithe modulaire](p004-monolithe-modulaire) | [Modular Monolith](en/p004-monolithe-modulaire) |
+| P005 | [Contexte délimité](p005-contexte-delimite) | [Bounded Context](en/p005-contexte-delimite) |
+| P006 | [Découpage par capacité métier](p006-capacite-metier) | [Decompose by Business Capability](en/p006-capacite-metier) |
+| P007 | [Figuier étrangleur](p007-figuier-etrangleur) | [Strangler Fig](en/p007-figuier-etrangleur) |
+| P008 | [Couche anticorruption](p008-couche-anticorruption) | [Anti-Corruption Layer](en/p008-couche-anticorruption) |
+| P009 | [Architecture cellulaire](p009-architecture-cellulaire) | [Cell-Based Architecture](en/p009-architecture-cellulaire) |
+| P010 | [Tampons de déploiement](p010-tampons-deploiement) | [Deployment Stamps](en/p010-tampons-deploiement) |
 
 ### II. Entrée du trafic et API · Traffic Entry and APIs
 
 | | Français | English |
 |---|---|---|
-| [P011](p011-repartiteur-de-charge) | Répartiteur de charge | Load Balancer |
-| [P012](p012-passerelle-api) | Passerelle d'API | API Gateway |
-| [P013](p013-backend-pour-frontend) | Backend pour frontend | Backends for Frontends |
-| [P014](p014-agregation-passerelle) | Agrégation par passerelle | Gateway Aggregation |
-| [P015](p015-delestage-passerelle) | Délestage par passerelle | Gateway Offloading |
-| [P016](p016-routage-passerelle) | Routage par passerelle | Gateway Routing |
-| [P017](p017-decouverte-services) | Découverte de services | Service Discovery |
-| [P018](p018-limitation-debit) | Limitation de débit | Rate Limiting |
-| [P019](p019-regulation-delestage) | Régulation et délestage | Throttling and Load Shedding |
-| [P020](p020-contrat-api) | Contrat d'API d'abord et versionnement | API-First Contracts and Versioning |
+| P011 | [Répartiteur de charge](p011-repartiteur-de-charge) | [Load Balancer](en/p011-repartiteur-de-charge) |
+| P012 | [Passerelle d'API](p012-passerelle-api) | [API Gateway](en/p012-passerelle-api) |
+| P013 | [Backend pour frontend](p013-backend-pour-frontend) | [Backends for Frontends](en/p013-backend-pour-frontend) |
+| P014 | [Agrégation par passerelle](p014-agregation-passerelle) | [Gateway Aggregation](en/p014-agregation-passerelle) |
+| P015 | [Délestage par passerelle](p015-delestage-passerelle) | [Gateway Offloading](en/p015-delestage-passerelle) |
+| P016 | [Routage par passerelle](p016-routage-passerelle) | [Gateway Routing](en/p016-routage-passerelle) |
+| P017 | [Découverte de services](p017-decouverte-services) | [Service Discovery](en/p017-decouverte-services) |
+| P018 | [Limitation de débit](p018-limitation-debit) | [Rate Limiting](en/p018-limitation-debit) |
+| P019 | [Régulation et délestage](p019-regulation-delestage) | [Throttling and Load Shedding](en/p019-regulation-delestage) |
+| P020 | [Contrat d'API d'abord et versionnement](p020-contrat-api) | [API-First Contracts and Versioning](en/p020-contrat-api) |
 
 ### III. Messagerie asynchrone · Asynchronous Messaging
 
 | | Français | English |
 |---|---|---|
-| [P021](p021-file-de-messages) | File de messages | Message Queue |
-| [P022](p022-publication-abonnement) | Publication et abonnement | Publish-Subscribe |
-| [P023](p023-consommateurs-concurrents) | Consommateurs concurrents | Competing Consumers |
-| [P024](p024-lissage-charge) | Lissage de charge par file | Queue-Based Load Leveling |
-| [P025](p025-file-prioritaire) | File prioritaire | Priority Queue |
-| [P026](p026-ticket-vestiaire) | Ticket de vestiaire | Claim Check |
-| [P027](p027-tuyaux-filtres) | Tuyaux et filtres | Pipes and Filters |
-| [P028](p028-requete-asynchrone) | Requête et réponse asynchrones | Asynchronous Request-Reply |
-| [P029](p029-messages-en-echec) | File des messages en échec | Dead Letter Queue |
-| [P030](p030-consommateur-idempotent) | Consommateur idempotent | Idempotent Consumer |
+| P021 | [File de messages](p021-file-de-messages) | [Message Queue](en/p021-file-de-messages) |
+| P022 | [Publication et abonnement](p022-publication-abonnement) | [Publish-Subscribe](en/p022-publication-abonnement) |
+| P023 | [Consommateurs concurrents](p023-consommateurs-concurrents) | [Competing Consumers](en/p023-consommateurs-concurrents) |
+| P024 | [Lissage de charge par file](p024-lissage-charge) | [Queue-Based Load Leveling](en/p024-lissage-charge) |
+| P025 | [File prioritaire](p025-file-prioritaire) | [Priority Queue](en/p025-file-prioritaire) |
+| P026 | [Ticket de vestiaire](p026-ticket-vestiaire) | [Claim Check](en/p026-ticket-vestiaire) |
+| P027 | [Tuyaux et filtres](p027-tuyaux-filtres) | [Pipes and Filters](en/p027-tuyaux-filtres) |
+| P028 | [Requête et réponse asynchrones](p028-requete-asynchrone) | [Asynchronous Request-Reply](en/p028-requete-asynchrone) |
+| P029 | [File des messages en échec](p029-messages-en-echec) | [Dead Letter Queue](en/p029-messages-en-echec) |
+| P030 | [Consommateur idempotent](p030-consommateur-idempotent) | [Idempotent Consumer](en/p030-consommateur-idempotent) |
 
 ### IV. Architecture événementielle · Event-Driven Architecture
 
 | | Français | English |
 |---|---|---|
-| [P031](p031-notification-evenement) | Notification d'événement | Event Notification |
-| [P032](p032-etat-porte-evenement) | État porté par l'événement | Event-Carried State Transfer |
-| [P033](p033-event-sourcing) | Event Sourcing | Event Sourcing |
-| [P034](p034-cqrs) | CQRS | CQRS |
-| [P035](p035-boite-envoi) | Boîte d'envoi transactionnelle | Transactional Outbox |
-| [P036](p036-capture-changements) | Capture des changements de données | Change Data Capture |
-| [P037](p037-saga-orchestree) | Saga orchestrée | Orchestrated Saga |
-| [P038](p038-saga-choregraphiee) | Saga chorégraphiée | Choreographed Saga |
-| [P039](p039-journal-partitionne) | Journal d'événements partitionné | Partitioned Event Log |
-| [P040](p040-registre-schemas) | Registre de schémas et évolution | Schema Registry and Evolution |
+| P031 | [Notification d'événement](p031-notification-evenement) | [Event Notification](en/p031-notification-evenement) |
+| P032 | [État porté par l'événement](p032-etat-porte-evenement) | [Event-Carried State Transfer](en/p032-etat-porte-evenement) |
+| P033 | [Event Sourcing](p033-event-sourcing) | [Event Sourcing](en/p033-event-sourcing) |
+| P034 | [CQRS](p034-cqrs) | [CQRS](en/p034-cqrs) |
+| P035 | [Boîte d'envoi transactionnelle](p035-boite-envoi) | [Transactional Outbox](en/p035-boite-envoi) |
+| P036 | [Capture des changements de données](p036-capture-changements) | [Change Data Capture](en/p036-capture-changements) |
+| P037 | [Saga orchestrée](p037-saga-orchestree) | [Orchestrated Saga](en/p037-saga-orchestree) |
+| P038 | [Saga chorégraphiée](p038-saga-choregraphiee) | [Choreographed Saga](en/p038-saga-choregraphiee) |
+| P039 | [Journal d'événements partitionné](p039-journal-partitionne) | [Partitioned Event Log](en/p039-journal-partitionne) |
+| P040 | [Registre de schémas et évolution](p040-registre-schemas) | [Schema Registry and Evolution](en/p040-registre-schemas) |
 
 ### V. Données à l'échelle · Data at Scale
 
 | | Français | English |
 |---|---|---|
-| [P041](p041-base-par-service) | Base par service | Database per Service |
-| [P042](p042-replicas-lecture) | Réplicas en lecture | Read Replicas |
-| [P043](p043-partitionnement-horizontal) | Partitionnement horizontal | Sharding |
-| [P044](p044-partitionnement-vertical) | Partitionnement vertical et fonctionnel | Vertical and Functional Partitioning |
-| [P045](p045-persistance-polyglotte) | Persistance polyglotte | Polyglot Persistence |
-| [P046](p046-vue-materialisee) | Vue matérialisée | Materialized View |
-| [P047](p047-table-index) | Table d'index | Index Table |
-| [P048](p048-cle-valet) | Clé de valet | Valet Key |
-| [P049](p049-oltp-olap) | Séparer transactionnel et analytique | Separating OLTP and OLAP |
-| [P050](p050-crdt) | Cohérence à terme et CRDT | Eventual Consistency and CRDTs |
+| P041 | [Base par service](p041-base-par-service) | [Database per Service](en/p041-base-par-service) |
+| P042 | [Réplicas en lecture](p042-replicas-lecture) | [Read Replicas](en/p042-replicas-lecture) |
+| P043 | [Partitionnement horizontal](p043-partitionnement-horizontal) | [Sharding](en/p043-partitionnement-horizontal) |
+| P044 | [Partitionnement vertical et fonctionnel](p044-partitionnement-vertical) | [Vertical and Functional Partitioning](en/p044-partitionnement-vertical) |
+| P045 | [Persistance polyglotte](p045-persistance-polyglotte) | [Polyglot Persistence](en/p045-persistance-polyglotte) |
+| P046 | [Vue matérialisée](p046-vue-materialisee) | [Materialized View](en/p046-vue-materialisee) |
+| P047 | [Table d'index](p047-table-index) | [Index Table](en/p047-table-index) |
+| P048 | [Clé de valet](p048-cle-valet) | [Valet Key](en/p048-cle-valet) |
+| P049 | [Séparer transactionnel et analytique](p049-oltp-olap) | [Separating OLTP and OLAP](en/p049-oltp-olap) |
+| P050 | [Cohérence à terme et CRDT](p050-crdt) | [Eventual Consistency and CRDTs](en/p050-crdt) |
 
 ### VI. Cache et performance · Caching and Performance
 
 | | Français | English |
 |---|---|---|
-| [P051](p051-cache-a-cote) | Cache à côté | Cache-Aside |
-| [P052](p052-lecture-ecriture-traversantes) | Lecture et écriture traversantes | Read-Through and Write-Through |
-| [P053](p053-ecriture-differee) | Écriture différée | Write-Behind |
-| [P054](p054-reseau-diffusion) | Réseau de diffusion de contenu | Content Delivery Network |
-| [P055](p055-contenu-statique) | Hébergement de contenu statique | Static Content Hosting |
-| [P056](p056-invalidation-cache) | Invalidation de cache | Cache Invalidation |
-| [P057](p057-fusion-requetes) | Fusion des requêtes | Request Coalescing |
-| [P058](p058-pagination-curseur) | Pagination par curseur | Cursor Pagination |
-| [P059](p059-regroupement-appels) | Regroupement des appels | Request Batching |
-| [P060](p060-calcul-bordure) | Calcul en bordure | Edge Computing |
+| P051 | [Cache à côté](p051-cache-a-cote) | [Cache-Aside](en/p051-cache-a-cote) |
+| P052 | [Lecture et écriture traversantes](p052-lecture-ecriture-traversantes) | [Read-Through and Write-Through](en/p052-lecture-ecriture-traversantes) |
+| P053 | [Écriture différée](p053-ecriture-differee) | [Write-Behind](en/p053-ecriture-differee) |
+| P054 | [Réseau de diffusion de contenu](p054-reseau-diffusion) | [Content Delivery Network](en/p054-reseau-diffusion) |
+| P055 | [Hébergement de contenu statique](p055-contenu-statique) | [Static Content Hosting](en/p055-contenu-statique) |
+| P056 | [Invalidation de cache](p056-invalidation-cache) | [Cache Invalidation](en/p056-invalidation-cache) |
+| P057 | [Fusion des requêtes](p057-fusion-requetes) | [Request Coalescing](en/p057-fusion-requetes) |
+| P058 | [Pagination par curseur](p058-pagination-curseur) | [Cursor Pagination](en/p058-pagination-curseur) |
+| P059 | [Regroupement des appels](p059-regroupement-appels) | [Request Batching](en/p059-regroupement-appels) |
+| P060 | [Calcul en bordure](p060-calcul-bordure) | [Edge Computing](en/p060-calcul-bordure) |
 
 ### VII. Résilience · Resilience
 
 | | Français | English |
 |---|---|---|
-| [P061](p061-delai-expiration) | Délai d'expiration | Timeout |
-| [P062](p062-nouvel-essai) | Nouvel essai avec recul exponentiel et gigue | Retry with Exponential Backoff and Jitter |
-| [P063](p063-disjoncteur) | Disjoncteur | Circuit Breaker |
-| [P064](p064-cloisons-etanches) | Cloisons étanches | Bulkhead |
-| [P065](p065-repli) | Repli et dégradation maîtrisée | Fallback and Graceful Degradation |
-| [P066](p066-point-de-sante) | Point de santé surveillé | Health Endpoint Monitoring |
-| [P067](p067-election-chef) | Élection de chef | Leader Election |
-| [P068](p068-compensation) | Transaction de compensation | Compensating Transaction |
-| [P069](p069-cle-idempotence) | Clé d'idempotence d'API | API Idempotency Key |
-| [P070](p070-ingenierie-chaos) | Ingénierie du chaos | Chaos Engineering |
+| P061 | [Délai d'expiration](p061-delai-expiration) | [Timeout](en/p061-delai-expiration) |
+| P062 | [Nouvel essai avec recul exponentiel et gigue](p062-nouvel-essai) | [Retry with Exponential Backoff and Jitter](en/p062-nouvel-essai) |
+| P063 | [Disjoncteur](p063-disjoncteur) | [Circuit Breaker](en/p063-disjoncteur) |
+| P064 | [Cloisons étanches](p064-cloisons-etanches) | [Bulkhead](en/p064-cloisons-etanches) |
+| P065 | [Repli et dégradation maîtrisée](p065-repli) | [Fallback and Graceful Degradation](en/p065-repli) |
+| P066 | [Point de santé surveillé](p066-point-de-sante) | [Health Endpoint Monitoring](en/p066-point-de-sante) |
+| P067 | [Élection de chef](p067-election-chef) | [Leader Election](en/p067-election-chef) |
+| P068 | [Transaction de compensation](p068-compensation) | [Compensating Transaction](en/p068-compensation) |
+| P069 | [Clé d'idempotence d'API](p069-cle-idempotence) | [API Idempotency Key](en/p069-cle-idempotence) |
+| P070 | [Ingénierie du chaos](p070-ingenierie-chaos) | [Chaos Engineering](en/p070-ingenierie-chaos) |
 
 ### VIII. Haute disponibilité et reprise · High Availability and Recovery
 
 | | Français | English |
 |---|---|---|
-| [P071](p071-multizone) | Redondance multizone | Multi-AZ Redundancy |
-| [P072](p072-actif-passif) | Actif-passif multirégion | Multi-Region Active-Passive |
-| [P073](p073-actif-actif) | Actif-actif multirégion | Multi-Region Active-Active |
-| [P074](p074-geode) | Géode | Geode |
-| [P075](p075-sauvegardes) | Sauvegardes testées et restauration à un instant donné | Tested Backups and Point-in-Time Recovery |
-| [P076](p076-rpo-rto) | Stratégie de reprise pilotée par RPO et RTO | Disaster Recovery Driven by RPO and RTO |
-| [P077](p077-replication-interregion) | Réplication interrégion | Cross-Region Replication |
-| [P078](p078-rayon-impact) | Réduction du rayon d'impact | Blast Radius Reduction |
-| [P079](p079-stabilite-statique) | Stabilité statique | Static Stability |
-| [P080](p080-partitionnement-aleatoire) | Partitionnement aléatoire | Shuffle Sharding |
+| P071 | [Redondance multizone](p071-multizone) | [Multi-AZ Redundancy](en/p071-multizone) |
+| P072 | [Actif-passif multirégion](p072-actif-passif) | [Multi-Region Active-Passive](en/p072-actif-passif) |
+| P073 | [Actif-actif multirégion](p073-actif-actif) | [Multi-Region Active-Active](en/p073-actif-actif) |
+| P074 | [Géode](p074-geode) | [Geode](en/p074-geode) |
+| P075 | [Sauvegardes testées et restauration à un instant donné](p075-sauvegardes) | [Tested Backups and Point-in-Time Recovery](en/p075-sauvegardes) |
+| P076 | [Stratégie de reprise pilotée par RPO et RTO](p076-rpo-rto) | [Disaster Recovery Driven by RPO and RTO](en/p076-rpo-rto) |
+| P077 | [Réplication interrégion](p077-replication-interregion) | [Cross-Region Replication](en/p077-replication-interregion) |
+| P078 | [Réduction du rayon d'impact](p078-rayon-impact) | [Blast Radius Reduction](en/p078-rayon-impact) |
+| P079 | [Stabilité statique](p079-stabilite-statique) | [Static Stability](en/p079-stabilite-statique) |
+| P080 | [Partitionnement aléatoire](p080-partitionnement-aleatoire) | [Shuffle Sharding](en/p080-partitionnement-aleatoire) |
 
 ### IX. Sécurité by design · Security by Design
 
 | | Français | English |
 |---|---|---|
-| [P081](p081-zero-confiance) | Zéro confiance | Zero Trust |
-| [P082](p082-identite-federee) | Identité fédérée | Federated Identity |
-| [P083](p083-gardien) | Gardien | Gatekeeper |
-| [P084](p084-defense-profondeur) | Défense en profondeur | Defense in Depth |
-| [P085](p085-moindre-privilege) | Moindre privilège | Least Privilege |
-| [P086](p086-secrets) | Gestion et rotation des secrets | Secrets Management and Rotation |
-| [P087](p087-chiffrement) | Chiffrement en transit et au repos | Encryption in Transit and at Rest |
-| [P088](p088-mtls) | Authentification mutuelle entre services | Mutual TLS Between Services |
-| [P089](p089-waf-ddos) | Pare-feu applicatif et protection DDoS | Web Application Firewall and DDoS Protection |
-| [P090](p090-journal-audit) | Journal d'audit immuable | Immutable Audit Log |
+| P081 | [Zéro confiance](p081-zero-confiance) | [Zero Trust](en/p081-zero-confiance) |
+| P082 | [Identité fédérée](p082-identite-federee) | [Federated Identity](en/p082-identite-federee) |
+| P083 | [Gardien](p083-gardien) | [Gatekeeper](en/p083-gardien) |
+| P084 | [Défense en profondeur](p084-defense-profondeur) | [Defense in Depth](en/p084-defense-profondeur) |
+| P085 | [Moindre privilège](p085-moindre-privilege) | [Least Privilege](en/p085-moindre-privilege) |
+| P086 | [Gestion et rotation des secrets](p086-secrets) | [Secrets Management and Rotation](en/p086-secrets) |
+| P087 | [Chiffrement en transit et au repos](p087-chiffrement) | [Encryption in Transit and at Rest](en/p087-chiffrement) |
+| P088 | [Authentification mutuelle entre services](p088-mtls) | [Mutual TLS Between Services](en/p088-mtls) |
+| P089 | [Pare-feu applicatif et protection DDoS](p089-waf-ddos) | [Web Application Firewall and DDoS Protection](en/p089-waf-ddos) |
+| P090 | [Journal d'audit immuable](p090-journal-audit) | [Immutable Audit Log](en/p090-journal-audit) |
 
 ### X. SaaS multi-tenant · Multi-Tenant SaaS
 
 | | Français | English |
 |---|---|---|
-| [P091](p091-silo) | Isolation en silo | Silo Isolation |
-| [P092](p092-pool) | Mutualisation en pool | Pooled Tenancy |
-| [P093](p093-pont) | Modèle pont | Bridge Model |
-| [P094](p094-routage-tenant) | Routage selon le tenant | Tenant-Aware Routing |
-| [P095](p095-voisin-bruyant) | Maîtrise du voisin bruyant | Noisy Neighbor Mitigation |
-| [P096](p096-securite-ligne) | Contexte tenant et sécurité au niveau ligne | Tenant Context and Row-Level Security |
-| [P097](p097-niveaux-offre) | Niveaux de service par offre | Service Tiers per Plan |
-| [P098](p098-embarquement) | Embarquement automatisé du tenant | Automated Tenant Onboarding |
-| [P099](p099-drapeaux) | Drapeaux de fonctionnalité | Feature Flags |
-| [P100](p100-mesure-tenant) | Mesure de consommation par tenant | Per-Tenant Metering |
+| P091 | [Isolation en silo](p091-silo) | [Silo Isolation](en/p091-silo) |
+| P092 | [Mutualisation en pool](p092-pool) | [Pooled Tenancy](en/p092-pool) |
+| P093 | [Modèle pont](p093-pont) | [Bridge Model](en/p093-pont) |
+| P094 | [Routage selon le tenant](p094-routage-tenant) | [Tenant-Aware Routing](en/p094-routage-tenant) |
+| P095 | [Maîtrise du voisin bruyant](p095-voisin-bruyant) | [Noisy Neighbor Mitigation](en/p095-voisin-bruyant) |
+| P096 | [Contexte tenant et sécurité au niveau ligne](p096-securite-ligne) | [Tenant Context and Row-Level Security](en/p096-securite-ligne) |
+| P097 | [Niveaux de service par offre](p097-niveaux-offre) | [Service Tiers per Plan](en/p097-niveaux-offre) |
+| P098 | [Embarquement automatisé du tenant](p098-embarquement) | [Automated Tenant Onboarding](en/p098-embarquement) |
+| P099 | [Drapeaux de fonctionnalité](p099-drapeaux) | [Feature Flags](en/p099-drapeaux) |
+| P100 | [Mesure de consommation par tenant](p100-mesure-tenant) | [Per-Tenant Metering](en/p100-mesure-tenant) |
 
 ### XI. Calcul, déploiement et plateforme · Compute, Deployment and Platform
 
 | | Français | English |
 |---|---|---|
-| [P101](p101-conteneurs) | Conteneurs orchestrés | Container Orchestration |
-| [P102](p102-serverless) | Fonctions serverless | Serverless Functions |
-| [P103](p103-autoscaling) | Mise à l'échelle automatique réactive et prédictive | Reactive and Predictive Autoscaling |
-| [P104](p104-sidecar) | Side-car | Sidecar |
-| [P105](p105-ambassadeur) | Ambassadeur | Ambassador |
-| [P106](p106-iac) | Infrastructure décrite en code | Infrastructure as Code |
-| [P107](p107-immuable) | Infrastructure immuable | Immutable Infrastructure |
-| [P108](p108-bleu-vert) | Déploiement bleu-vert | Blue-Green Deployment |
-| [P109](p109-canari) | Déploiement canari | Canary Release |
-| [P110](p110-gitops) | GitOps | GitOps |
+| P101 | [Conteneurs orchestrés](p101-conteneurs) | [Container Orchestration](en/p101-conteneurs) |
+| P102 | [Fonctions serverless](p102-serverless) | [Serverless Functions](en/p102-serverless) |
+| P103 | [Mise à l'échelle automatique réactive et prédictive](p103-autoscaling) | [Reactive and Predictive Autoscaling](en/p103-autoscaling) |
+| P104 | [Side-car](p104-sidecar) | [Sidecar](en/p104-sidecar) |
+| P105 | [Ambassadeur](p105-ambassadeur) | [Ambassador](en/p105-ambassadeur) |
+| P106 | [Infrastructure décrite en code](p106-iac) | [Infrastructure as Code](en/p106-iac) |
+| P107 | [Infrastructure immuable](p107-immuable) | [Immutable Infrastructure](en/p107-immuable) |
+| P108 | [Déploiement bleu-vert](p108-bleu-vert) | [Blue-Green Deployment](en/p108-bleu-vert) |
+| P109 | [Déploiement canari](p109-canari) | [Canary Release](en/p109-canari) |
+| P110 | [GitOps](p110-gitops) | [GitOps](en/p110-gitops) |
 
 ### XII. Observabilité et gouvernance · Observability and Governance
 
 | | Français | English |
 |---|---|---|
-| [P111](p111-journaux) | Journaux structurés et corrélés | Structured and Correlated Logs |
-| [P112](p112-tracage) | Traçage distribué | Distributed Tracing |
-| [P113](p113-red-use) | Métriques RED et USE | RED and USE Metrics |
-| [P114](p114-slo) | Objectifs de niveau de service et budget d'erreur | Service Level Objectives and Error Budgets |
-| [P115](p115-alertes) | Alertes sur symptômes | Symptom-Based Alerting |
-| [P116](p116-synthetique) | Surveillance synthétique | Synthetic Monitoring |
-| [P117](p117-runbooks) | Runbooks et remédiation automatisée | Runbooks and Automated Remediation |
-| [P118](p118-configuration) | Magasin de configuration externe | External Configuration Store |
-| [P119](p119-cout) | Architecture pilotée par le coût | Cost-Aware Architecture |
-| [P120](p120-adr-conformite) | Décisions d'architecture et fonctions de conformité | Architecture Decisions and Fitness Functions |
+| P111 | [Journaux structurés et corrélés](p111-journaux) | [Structured and Correlated Logs](en/p111-journaux) |
+| P112 | [Traçage distribué](p112-tracage) | [Distributed Tracing](en/p112-tracage) |
+| P113 | [Métriques RED et USE](p113-red-use) | [RED and USE Metrics](en/p113-red-use) |
+| P114 | [Objectifs de niveau de service et budget d'erreur](p114-slo) | [Service Level Objectives and Error Budgets](en/p114-slo) |
+| P115 | [Alertes sur symptômes](p115-alertes) | [Symptom-Based Alerting](en/p115-alertes) |
+| P116 | [Surveillance synthétique](p116-synthetique) | [Synthetic Monitoring](en/p116-synthetique) |
+| P117 | [Runbooks et remédiation automatisée](p117-runbooks) | [Runbooks and Automated Remediation](en/p117-runbooks) |
+| P118 | [Magasin de configuration externe](p118-configuration) | [External Configuration Store](en/p118-configuration) |
+| P119 | [Architecture pilotée par le coût](p119-cout) | [Cost-Aware Architecture](en/p119-cout) |
+| P120 | [Décisions d'architecture et fonctions de conformité](p120-adr-conformite) | [Architecture Decisions and Fitness Functions](en/p120-adr-conformite) |
 
 ### XIII. Applications IA à l'échelle · AI Applications at Scale
 
 | | Français | English |
 |---|---|---|
-| [P121](p121-passerelle-llm) | Passerelle LLM | LLM Gateway |
-| [P122](p122-cache-semantique) | Cache sémantique | Semantic Cache |
-| [P123](p123-rag) | Génération augmentée par récupération | Retrieval-Augmented Generation |
-| [P124](p124-recherche-hybride) | Recherche hybride vectorielle et lexicale | Hybrid Vector and Keyword Search |
-| [P125](p125-routage-modeles) | Routage et repli de modèles | Model Routing and Fallback |
-| [P126](p126-garde-fous) | Garde-fous | Guardrails |
-| [P127](p127-agents) | Orchestration d'agents | Agent Orchestration |
-| [P128](p128-humain-boucle) | Humain dans la boucle | Human in the Loop |
-| [P129](p129-evaluation) | Évaluation continue et observabilité des LLM | Continuous Evaluation and LLM Observability |
-| [P130](p130-lots) | Inférence par lots asynchrone | Asynchronous Batch Inference |
+| P121 | [Passerelle LLM](p121-passerelle-llm) | [LLM Gateway](en/p121-passerelle-llm) |
+| P122 | [Cache sémantique](p122-cache-semantique) | [Semantic Cache](en/p122-cache-semantique) |
+| P123 | [Génération augmentée par récupération](p123-rag) | [Retrieval-Augmented Generation](en/p123-rag) |
+| P124 | [Recherche hybride vectorielle et lexicale](p124-recherche-hybride) | [Hybrid Vector and Keyword Search](en/p124-recherche-hybride) |
+| P125 | [Routage et repli de modèles](p125-routage-modeles) | [Model Routing and Fallback](en/p125-routage-modeles) |
+| P126 | [Garde-fous](p126-garde-fous) | [Guardrails](en/p126-garde-fous) |
+| P127 | [Orchestration d'agents](p127-agents) | [Agent Orchestration](en/p127-agents) |
+| P128 | [Humain dans la boucle](p128-humain-boucle) | [Human in the Loop](en/p128-humain-boucle) |
+| P129 | [Évaluation continue et observabilité des LLM](p129-evaluation) | [Continuous Evaluation and LLM Observability](en/p129-evaluation) |
+| P130 | [Inférence par lots asynchrone](p130-lots) | [Asynchronous Batch Inference](en/p130-lots) |
 
 ## Une erreur ? · Found a mistake?
 
